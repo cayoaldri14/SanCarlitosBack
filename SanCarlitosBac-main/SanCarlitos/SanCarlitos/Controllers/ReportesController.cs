@@ -17,6 +17,9 @@ namespace SanCarlitos.Controllers
             _service = service;
         }
 
+
+
+
         //[Authorize(Roles = "Administrador")]
         [HttpGet("ingresos-veterinarios")]
         public async Task<IActionResult> ObtenerIngresosVeterinarios(
